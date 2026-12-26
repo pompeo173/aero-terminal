@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="pompeo">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Личный кабинет пассажира — АЭРО ХАБ 173</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/core.css">
+  <link rel="stylesheet" href="css/modules.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-rail" aria-label="Навигация терминала">
+      <a href="index.html" class="rail-code" title="На главную">
+        <svg class="rail-logo-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://w3.org" aria-hidden="true">
+          <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+        </svg>
+        <span>АЭРО</span>
+      </a>
+
+      <nav class="rail-nav">
+        <a href="index.html" class="rail-link">
+          <span class="rail-icon">01</span>
+          <span>Хаб</span>
+        </a>
+        <a href="flights.html" class="rail-link">
+          <span class="rail-icon">02</span>
+          <span>Табло</span>
+          <span class="rail-badge" data-saved-badge hidden>1</span>
+        </a>
+        <a href="cabin.html" class="rail-link">
+          <span class="rail-icon">03</span>
+          <span>Салон</span>
+        </a>
+        <a href="services.html" class="rail-link">
+          <span class="rail-icon">04</span>
+          <span>Сервисы</span>
+        </a>
+        <a href="profile.html" class="rail-link is-active">
+          <span class="rail-icon">05</span>
+          <span>Кабинет</span>
+        </a>
+      </nav>
+
+      <div class="rail-clock">
+        <span>ВРЕМЯ ХАБА</span>
+        <strong data-hub-clock>12:00</strong>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <div class="metar-bar glass-panel">
+        <span class="metar-live"><span class="pulse-amber"></span> ПРОГРАММА ПРИВИЛЕГИЙ · АЭРО КЛУБ</span>
+        <span>УРОВЕНЬ: ПЛАТИНА · НАКОПЛЕНО 34 200 МИЛЬ</span>
+        <span class="mono-tag">КАРТА № 173-8840</span>
+      </div>
+
+      <main>
+        <div class="section-head">
+          <span class="mono-tag">ПЕРСОНАЛЬНЫЙ ПРОФИЛЬ ПАССАЖИРА</span>
+          <h2>Статус, бронирования и подарки</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="loyalty-card glass-panel" data-tilt>
+            <div class="card-glare"></div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="mono-tag">СТАТУСНАЯ КАРТА · ПЛАТИНА</span>
+              <span class="mono-tag" data-miles-count>34 200 МИЛЬ</span>
+            </div>
+
+            <div>
+              <h3>Роман · Приоритет 1-го класса</h3>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px;">
+                До уровня «Бриллиант» и безлимитного доступа в VIP-терминал осталось 5 800 миль.
+              </p>
+            </div>
+
+            <div>
+              <div class="miles-bar">
+                <div class="miles-fill" data-miles-bar></div>
+              </div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--text-muted); margin-top: 6px;">
+                <span>Платина (30 000)</span>
+                <span>Бриллиант (40 000)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="range-box glass-panel">
+            <span class="mono-tag">АКТИВНЫЕ БРОНИ В ХАБЕ</span>
+            <h3>Сводка вашего путешествия</h3>
+            <div class="floor-zone-box">
+              <strong>Отслеживаемый рейс и кресло</strong>
+              <span data-profile-flight>Рейс СУ-520 (Дубай) · Место 1А</span>
+            </div>
+            <div class="floor-zone-box">
+              <strong>Паркинг и сервисы терминала</strong>
+              <span data-profile-services>Бронирования пока не оформлены</span>
+            </div>
+          </div>
+        </div>
+        <section class="section-block">
+          <div class="section-head">
+            <span class="mono-tag">ПЕРСОНАЛЬНЫЕ ПРИВИЛЕГИИ</span>
+            <h2>Редкие подарки и бонусы за перелёты</h2>
+          </div>
+
+          <div class="gifts-grid">
+            <article class="gift-card glass-panel" data-gift-id="lounge15">
+              <span class="mono-tag">СКИДКА 15%</span>
+              <h3>Бизнес-зал «Стратосфера»</h3>
+              <p style="font-size: 0.86rem; color: var(--text-muted);">Персональный промокод на посещение лаунжа и спа-зоны перед вылетом.</p>
+              <button type="button" class="btn-primary btn-sm" data-claim-gift="lounge15" data-gift-code="AERO-VIP15">Забрать подарок</button>
+            </article>
+
+            <article class="gift-card glass-panel" data-gift-id="maybach">
+              <span class="mono-tag">ПРИВИЛЕГИЯ ХАБА</span>
+              <h3>Трансфер к трапу в подарок</h3>
+              <p style="font-size: 0.86rem; color: var(--text-muted);">Бесплатная подача представительского седана от VIP-терминала к борту.</p>
+              <button type="button" class="btn-primary btn-sm" data-claim-gift="maybach" data-gift-code="JET-DRIVE">Забрать подарок</button>
+            </article>
+
+            <article class="gift-card glass-panel" data-gift-id="upgrade">
+              <span class="mono-tag">ОБМЕН МИЛЬ · 2 500 МИЛЬ</span>
+              <h3>Повышение до 1-го класса</h3>
+              <p style="font-size: 0.86rem; color: var(--text-muted);">Мгновенный апгрейд вашего текущего кресла на любой прямой рейс.</p>
+              <button type="button" class="btn-glass btn-sm" data-claim-gift="upgrade" data-gift-miles="2500" data-gift-code="FIRST-SUITE">Обменять мили</button>
+            </article>
+          </div>
+          <p class="mono-tag" style="margin-top: 14px;" data-gift-status role="status"></p>
+        </section>
+
+        <section class="section-block">
+          <div class="admin-box glass-panel">
+            <span class="mono-tag">СЛУЖЕБНЫЙ КОНТУР · ЗАЩИТА ДОСТУПА</span>
+            <h3>Панель диспетчера терминала</h3>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin: 6px 0 16px;">
+              Доступ только для сотрудников смены (демо-код для проверки в портфолио: 1730). При 3 ошибках вход блокируется.
+            </p>
+
+            <form class="deck-input-row" style="max-width: 380px;" data-admin-login novalidate>
+              <input type="text" name="trap" hidden tabindex="-1" autocomplete="off">
+              <input type="password" name="pin" placeholder="Пин-код смены" maxlength="8" autocomplete="off" required>
+              <button type="submit" class="btn-primary btn-sm">Войти</button>
+            </form>
+            <p class="mono-tag" style="margin-top: 10px;" data-admin-msg role="status"></p>
+
+            <div data-admin-panel hidden style="margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--glass-border-subtle);">
+              <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+                <span class="mono-tag">СМЕНА АКТИВНА · УПРАВЛЕНИЕ ПОЛОСОЙ</span>
+                <button type="button" class="btn-glass btn-sm" data-admin-logout>Завершить сеанс</button>
+              </div>
+              <div class="sector-chips" style="justify-content: flex-start; margin-top: 14px;">
+                <button type="button" class="sector-chip is-active" data-runway-mode="Штатный режим · ВПП открыта">Штатный режим</button>
+                <button type="button" class="sector-chip" data-runway-mode="Противообледенительная обработка бортов">Антиобледенение</button>
+                <button type="button" class="sector-chip" data-runway-mode="Приоритет приёма VIP-бортов">Приоритет VIP</button>
+              </div>
+              <p class="mono-tag" style="margin-top: 12px;" data-runway-status>ТЕКУЩИЙ СТАТУС: Штатный режим · ВПП открыта</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a href="https://github.io" target="_blank" rel="noopener noreferrer" class="signature-link">
+          <span class="rail-dot"></span>pompeo made it.
+        </a>
+        <span class="mono-tag">АЭРО ХАБ 173 · ЛИЧНЫЙ КАБИНЕТ</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

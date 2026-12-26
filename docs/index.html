@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="pompeo">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>АЭРО ХАБ 173 — Международный терминал</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/core.css">
+  <link rel="stylesheet" href="css/hero-sky.css">
+  <link rel="stylesheet" href="css/modules.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-rail" aria-label="Навигация терминала">
+      <a href="index.html" class="rail-code" title="На главную">
+        <svg class="rail-logo-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://w3.org" aria-hidden="true">
+          <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+        </svg>
+        <span>АЭРО</span>
+      </a>
+
+      <nav class="rail-nav">
+        <a href="index.html" class="rail-link is-active">
+          <span class="rail-icon">01</span>
+          <span>Хаб</span>
+        </a>
+        <a href="flights.html" class="rail-link">
+          <span class="rail-icon">02</span>
+          <span>Табло</span>
+          <span class="rail-badge" data-saved-badge hidden>1</span>
+        </a>
+        <a href="cabin.html" class="rail-link">
+          <span class="rail-icon">03</span>
+          <span>Салон</span>
+        </a>
+        <a href="services.html" class="rail-link">
+          <span class="rail-icon">04</span>
+          <span>Сервисы</span>
+        </a>
+        <a href="profile.html" class="rail-link">
+          <span class="rail-icon">05</span>
+          <span>Кабинет</span>
+        </a>
+      </nav>
+
+      <div class="rail-clock">
+        <span>ВРЕМЯ ХАБА</span>
+        <strong data-hub-clock>12:00</strong>
+      </div>
+    </aside>
+
+    <div class="workspace workspace-flush">
+      <section class="sky-hero" data-sky-hero data-anim-mode="scan">
+        <div class="sky-bg-layer">
+          <img src="assets/hero-sky.jpg" alt="Авиалайнер на взлётной полосе">
+        </div>
+
+        <div class="hud-overlay" aria-hidden="true">
+          <div class="runway-scan-beam"></div>
+        </div>
+
+        <div class="sky-top-hud">
+          <div class="metar-pill glass-panel">
+            <span class="pulse-amber"></span>
+            <span>МЕТЕОСВОДКА: ЯСНО · ПОЛОСА 06Л/24П ОТКРЫТА · ВЕТЕР 4 М/С</span>
+          </div>
+          <span class="mono-tag">ТЕРМИНАЛЬНЫЙ КОМПЛЕКС 173</span>
+        </div>
+
+        <div class="sky-center-title">
+          <span class="mono-tag">МЕЖДУНАРОДНЫЙ АВИАЦИОННЫЙ ХАБ</span>
+          <h1>Пространство чистого полёта</h1>
+          <p>Цифровой терминал с мгновенным выходом на посадку, живым радаром рейсов, выбором кресла с видом из иллюминатора и привилегиями первого класса.</p>
+        </div>
+        <div class="sky-deck glass-panel">
+          <form class="deck-search" data-quick-search>
+            <span class="mono-tag">БЫСТРЫЙ ПОИСК РЕЙСА</span>
+            <div class="deck-input-row">
+              <input type="text" name="query" placeholder="Город или номер (Дубай, СУ-1402)" maxlength="40" aria-label="Поиск рейса">
+              <button type="submit" class="btn-primary btn-sm">Найти ↗</button>
+            </div>
+          </form>
+
+          <div class="deck-divider"></div>
+
+          <div class="deck-sectors">
+            <div class="deck-sector-head">
+              <span class="mono-tag" data-sector-code>СЕКТОР А · МЕЖДУНАРОДНЫЙ</span>
+              <span class="sector-load" data-sector-gates>Выходы А1–А18 · Досмотр 6 мин</span>
+            </div>
+            <div class="sector-chips" role="group" aria-label="Выбор сектора">
+              <button type="button" class="sector-chip is-active" data-sector="A">Терминал А</button>
+              <button type="button" class="sector-chip" data-sector="B">Терминал Б</button>
+              <button type="button" class="sector-chip" data-sector="VIP">VIP Перрон</button>
+            </div>
+          </div>
+
+          <div class="deck-divider"></div>
+
+          <div class="deck-links">
+            <a href="flights.html" class="btn-glass btn-sm">Онлайн-табло</a>
+            <a href="cabin.html" class="btn-glass btn-sm">Выбор места 3D</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="workspace-inner">
+        <section class="section-block">
+          <div class="section-head" data-reveal>
+            <span class="mono-tag">КАРТА ПОЛЁТОВ</span>
+            <h2>Прямые направления и телеметрия борта</h2>
+          </div>
+
+          <div class="routes-grid" data-reveal>
+            <div class="route-map-card glass-panel">
+              <svg class="route-svg" viewBox="0 0 600 230" fill="none" xmlns="http://w3.org" aria-label="Интерактивная карта маршрутов">
+                <path class="flight-arc is-active" data-arc="dxb" d="M220 95 Q 275 130 315 168" />
+                <path class="flight-arc" data-arc="hnd" d="M220 95 Q 390 45 535 125" />
+                <path class="flight-arc" data-arc="lhr" d="M220 95 Q 165 65 110 88" />
+                <path class="flight-arc" data-arc="mle" d="M220 95 Q 305 165 375 205" />
+                <path class="flight-arc" data-arc="ist" d="M220 95 Q 225 125 235 148" />
+
+                <g class="city-node">
+                  <circle cx="220" cy="95" r="7" />
+                  <text x="200" y="80">ХАБ 173</text>
+                </g>
+                <g class="city-node is-active" data-route-city="dxb">
+                  <circle cx="315" cy="168" r="6" />
+                  <text x="328" y="172">Дубай</text>
+                </g>
+                <g class="city-node" data-route-city="hnd">
+                  <circle cx="535" cy="125" r="6" />
+                  <text x="490" y="114">Токио</text>
+                </g>
+                <g class="city-node" data-route-city="lhr">
+                  <circle cx="110" cy="88" r="6" />
+                  <text x="58" y="84">Лондон</text>
+                </g>
+                <g class="city-node" data-route-city="mle">
+                  <circle cx="375" cy="205" r="6" />
+                  <text x="388" y="209">Мальдивы</text>
+                </g>
+                <g class="city-node" data-route-city="ist">
+                  <circle cx="235" cy="148" r="6" />
+                  <text x="172" y="154">Стамбул</text>
+                </g>
+              </svg>
+
+              <div class="sector-chips" role="group" aria-label="Выбор направления">
+                <button type="button" class="sector-chip is-active" data-route-btn="dxb">Дубай</button>
+                <button type="button" class="sector-chip" data-route-btn="hnd">Токио</button>
+                <button type="button" class="sector-chip" data-route-btn="lhr">Лондон</button>
+                <button type="button" class="sector-chip" data-route-btn="mle">Мальдивы</button>
+                <button type="button" class="sector-chip" data-route-btn="ist">Стамбул</button>
+              </div>
+            </div>
+
+            <aside class="telemetry-card glass-panel" data-tilt>
+              <div class="card-glare"></div>
+              <div>
+                <span class="mono-tag" data-route-code>МАРШРУТ: ХАБ 173 → ДУБАЙ</span>
+                <h3 data-route-plane>Boeing 777-300ER</h3>
+              </div>
+
+              <div class="telemetry-metrics">
+                <div>
+                  <span>ВРЕМЯ В ПУТИ</span>
+                  <strong data-route-time>5 ч 15 мин</strong>
+                </div>
+                <div>
+                  <span>ЭШЕЛОН ПОЛЁТА</span>
+                  <strong data-route-alt>11 300 м</strong>
+                </div>
+                <div>
+                  <span>СКОРОСТЬ БОРТА</span>
+                  <strong data-route-speed>905 км/ч</strong>
+                </div>
+                <div>
+                  <span>БЛИЖАЙШИЙ РЕЙС</span>
+                  <strong data-route-next>14:25 · СУ-520</strong>
+                </div>
+              </div>
+
+              <a href="cabin.html" class="btn-primary btn-full">Выбрать место на борту ↗</a>
+            </aside>
+          </div>
+        </section>
+         <section class="section-block">
+          <div class="floor-guide glass-panel" data-reveal>
+            <div>
+              <span class="mono-tag">СХЕМА ТЕРМИНАЛА И МАРШРУТЫ</span>
+              <h2>Интерактивная карта аэропорта</h2>
+              <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 6px;">
+                Выберите ваш сценарий — стрелки на плане покажут точный путь по терминалу.
+              </p>
+              <div class="floor-tabs" role="tablist">
+                <button type="button" class="floor-btn is-active" data-map-route="depart">
+                  <strong>Вылет · От входа до гейта А3</strong>
+                  <small>Стойки регистрации → Ускоренный досмотр → Бизнес-зал → Выход А3</small>
+                </button>
+                <button type="button" class="floor-btn" data-map-route="arrive">
+                  <strong>Прилёт · От трапа до паркинга П1</strong>
+                  <small>Телетрап А1 → Паспортный контроль → Лента багажа №2 → Паркинг</small>
+                </button>
+                <button type="button" class="floor-btn" data-map-route="vip">
+                  <strong>VIP-коридор · Прямой выезд на перрон</strong>
+                  <small>Отдельный въезд → Гостиная «Первый» → Индивидуальный трансфер к борту</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="terminal-map-box">
+              <svg class="airport-plan-svg" viewBox="0 0 560 320" fill="none" xmlns="http://w3.org" aria-label="План-схема аэропорта со стрелками">
+                <defs>
+                  <marker id="arrowHead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                    <path d="M0 0 L8 4 L0 8 Z" fill="#0284c7" />
+                  </marker>
+                </defs>
+
+                <rect x="16" y="16" width="528" height="288" rx="20" fill="rgba(255,255,255,0.65)" stroke="#ffffff" stroke-width="2" />
+
+                <rect x="36" y="220" width="130" height="62" rx="12" class="plan-room" />
+                <text x="101" y="247" text-anchor="middle" class="plan-title">ВХОД / ПАРКИНГ П1</text>
+                <text x="101" y="264" text-anchor="middle" class="plan-sub">Зона подъезда</text>
+
+                <rect x="36" y="128" width="130" height="66" rx="12" class="plan-room" />
+                <text x="101" y="157" text-anchor="middle" class="plan-title">РЕГИСТРАЦИЯ</text>
+                <text x="101" y="174" text-anchor="middle" class="plan-sub">Стойки А1–А12</text>
+
+                <rect x="205" y="128" width="135" height="66" rx="12" class="plan-room" />
+                <text x="272" y="157" text-anchor="middle" class="plan-title">ДОСМОТР / ПАСПОРТ</text>
+                <text x="272" y="174" text-anchor="middle" class="plan-sub">Коридор 4 мин</text>
+
+                <rect x="205" y="220" width="135" height="62" rx="12" class="plan-room" />
+                <text x="272" y="247" text-anchor="middle" class="plan-title">ВЫДАЧА БАГАЖА</text>
+                <text x="272" y="264" text-anchor="middle" class="plan-sub">Ленты 1–4</text>
+
+                <rect x="380" y="128" width="144" height="66" rx="12" class="plan-room plan-vip" />
+                <text x="452" y="157" text-anchor="middle" class="plan-title">БИЗНЕС-ЗАЛ</text>
+                <text x="452" y="174" text-anchor="middle" class="plan-sub">Лаунж «Стратосфера»</text>
+
+                <rect x="380" y="220" width="144" height="62" rx="12" class="plan-room plan-vip" />
+                <text x="452" y="247" text-anchor="middle" class="plan-title">VIP-ТЕРМИНАЛ</text>
+                <text x="452" y="264" text-anchor="middle" class="plan-sub">Перрон С</text>
+
+                <rect x="36" y="34" width="145" height="54" rx="12" class="plan-gate" />
+                <text x="108" y="65" text-anchor="middle" class="plan-title">ТЕЛЕТРАП А1</text>
+
+                <rect x="205" y="34" width="145" height="54" rx="12" class="plan-gate" />
+                <text x="277" y="65" text-anchor="middle" class="plan-title">ГЕЙТ А3 · ПОСАДКА</text>
+
+                <rect x="380" y="34" width="144" height="54" rx="12" class="plan-gate" />
+                <text x="452" y="65" text-anchor="middle" class="plan-title">ВЫЕЗД К БОРТУ</text>
+
+                <path class="route-arrow is-visible" data-plan-path="depart" d="M 101 220 L 101 198 M 166 161 L 200 161 M 340 161 L 375 161 M 430 128 L 310 92" marker-end="url(#arrowHead)" />
+                <path class="route-arrow" data-plan-path="arrive" d="M 115 88 L 245 125 M 272 194 L 272 215 M 205 251 L 171 251" marker-end="url(#arrowHead)" />
+                <path class="route-arrow" data-plan-path="vip" d="M 452 220 L 452 198 M 475 128 L 460 93" marker-end="url(#arrowHead)" />
+              </svg>
+              <span class="mono-tag" data-map-caption>ВРЕМЯ В ПУТИ ПО МАРШРУТУ: 11 МИНУТ · БЕЗ ОЧЕРЕДЕЙ</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section-block">
+          <div class="lounge-feature glass-panel" data-reveal>
+            <div class="lounge-photo">
+              <img src="assets/lounge.jpg" alt="Панорамный бизнес-зал терминала" loading="lazy">
+            </div>
+            <div class="lounge-info">
+              <span class="mono-tag">СЕРВИС ПЕРВОГО КЛАССА</span>
+              <h2>От входа в терминал до трапа за 15 минут</h2>
+              <p>
+                Автоматические биометрические коридоры, выделенная линия ускоренного досмотра и панорамные залы ожидания с видом на взлётную полосу.
+              </p>
+              <div class="lounge-stats">
+                <div>
+                  <strong>4 мин</strong>
+                  <span>Ускоренный досмотр</span>
+                </div>
+                <div>
+                  <strong>24 / 7</strong>
+                  <span>VIP Перрон</span>
+                </div>
+                <div>
+                  <strong>3 уровня</strong>
+                  <span>Умная навигация</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <a href="https://github.io" target="_blank" rel="noopener noreferrer" class="signature-link">
+            <span class="rail-dot"></span>pompeo made it.
+          </a>
+          <span class="mono-tag">АЭРО ХАБ 173 · МЕЖДУНАРОДНЫЙ ТЕРМИНАЛ</span>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

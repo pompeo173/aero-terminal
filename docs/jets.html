@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="pompeo">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Бизнес-авиация и чартеры — AERO TERMINAL</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/core.css">
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+  </div>
+
+  <div class="app-shell">
+    <aside class="side-rail" aria-label="Навигация терминала">
+      <a href="index.html" class="rail-code">
+        <span class="rail-dot"></span>
+        <span>AERO</span>
+      </a>
+
+      <nav class="rail-nav">
+        <a href="index.html" class="rail-link">
+          <span class="rail-icon">01</span>
+          <span>Хаб</span>
+        </a>
+        <a href="flights.html" class="rail-link">
+          <span class="rail-icon">02</span>
+          <span>Табло</span>
+          <span class="rail-badge" data-saved-badge hidden>1</span>
+        </a>
+        <a href="jets.html" class="rail-link is-active">
+          <span class="rail-icon">03</span>
+          <span>Джеты</span>
+        </a>
+      </nav>
+
+      <div class="rail-clock">
+        <span>HUB TIME</span>
+        <strong data-hub-clock>12:00</strong>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <div class="metar-bar glass-panel">
+        <span class="metar-live"><span class="pulse-amber"></span> VIP TERMINAL · PRIVATE APRON</span>
+        <span>ВЫЛЕТ ЧЕРЕЗ 30 МИНУТ ПОСЛЕ ПРИБЫТИЯ В ХАБ</span>
+        <span class="mono-tag">ПЕРРОН C · ДИСПЕТЧЕР 24/7</span>
+      </div>
+
+      <main>
+        <div class="section-head">
+          <span class="mono-tag">// PRIVATE AVIATION &amp; CHARTER</span>
+          <h2>Конфигуратор бизнес-джета</h2>
+        </div>
+
+        <div class="jets-grid">
+          <div>
+            <div class="jet-cards" role="group" aria-label="Выбор класса джета">
+              <button type="button" class="jet-option glass-panel is-selected" data-jet-btn data-rate="4200" data-max-km="3500" data-max-pax="6" data-jet-name="Light Jet · Citation CJ4">
+                <span class="mono-tag">LIGHT JET</span>
+                <strong>До 6 мест</strong>
+                <small>Дальность до 3 500 км</small>
+              </button>
+
+              <button type="button" class="jet-option glass-panel" data-jet-btn data-rate="6800" data-max-km="6200" data-max-pax="9" data-jet-name="Midsize · Challenger 350">
+                <span class="mono-tag">MIDSIZE</span>
+                <strong>До 9 мест</strong>
+                <small>Дальность до 6 200 км</small>
+              </button>
+
+              <button type="button" class="jet-option glass-panel" data-jet-btn data-rate="10500" data-max-km="11500" data-max-pax="14" data-jet-name="Heavy · Gulfstream G650">
+                <span class="mono-tag">HEAVY JET</span>
+                <strong>До 14 мест</strong>
+                <small>Дальность до 11 500 км</small>
+              </button>
+            </div>
+
+            <div class="range-box glass-panel">
+              <label class="slider-field">
+                <div class="slider-head">
+                  <span>Дальность маршрута</span>
+                  <span class="mono-tag" data-dist-val>2 400 км</span>
+                </div>
+                <input type="range" min="600" max="11000" step="200" value="2400" data-dist-range>
+              </label>
+
+              <label class="slider-field">
+                <div class="slider-head">
+                  <span>Количество пассажиров</span>
+                  <span class="mono-tag" data-pax-val>4 чел.</span>
+                </div>
+                <input type="range" min="1" max="14" step="1" value="4" data-pax-range>
+              </label>
+
+              <div class="sector-chips" role="group" aria-label="Дополнительные опции VIP">
+                <button type="button" class="sector-chip is-active" data-vip-opt data-opt-cost="1200">VIP-терминал и таможня</button>
+                <button type="button" class="sector-chip" data-vip-opt data-opt-cost="900">Авторский кейтеринг</button>
+                <button type="button" class="sector-chip" data-vip-opt data-opt-cost="600">Трансфер к трапу</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="radar-stage glass-panel" data-tilt>
+            <div class="card-glare"></div>
+            <span class="mono-tag" data-radar-jet>LIGHT JET · CITATION CJ4</span>
+
+            <div class="radar-ring-box">
+              <div class="radar-pulse" data-radar-circle>✈</div>
+            </div>
+
+            <div>
+              <span class="mono-tag">ВРЕМЯ В ПОЛЁТЕ: <span data-flight-hours>~ 3.0 Ч</span></span>
+              <h3 class="pass-code" data-jet-total>$11 280</h3>
+            </div>
+
+            <form class="quick-search-box glass-panel" data-jet-form novalidate>
+              <input type="text" name="website" hidden tabindex="-1" autocomplete="off">
+              <input type="text" name="contact" placeholder="Ваш телефон или @telegram" maxlength="50" required aria-label="Контакт для расчёта">
+              <button type="submit" class="btn-primary btn-sm" data-magnetic>Запросить борт</button>
+            </form>
+            <p class="mono-tag" data-jet-status role="status"></p>
+          </aside>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <a href="https://github.io" target="_blank" rel="noopener noreferrer" class="signature-link">
+          <span class="rail-dot"></span>pompeo made it.
+        </a>
+        <span class="mono-tag">AERO TERMINAL · PRIVATE AVIATION</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

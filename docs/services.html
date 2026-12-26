@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="pompeo">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Паркинг, VIP-трансфер и бизнес-залы — АЭРО ХАБ 173</title>
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/core.css">
+  <link rel="stylesheet" href="css/modules.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="side-rail" aria-label="Навигация терминала">
+      <a href="index.html" class="rail-code" title="На главную">
+        <svg class="rail-logo-svg" viewBox="0 0 24 24" fill="currentColor" xmlns="http://w3.org" aria-hidden="true">
+          <path d="M21 16v-2l-8-5V3.5c0-.83-.67-1.5-1.5-1.5S10 2.67 10 3.5V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/>
+        </svg>
+        <span>АЭРО</span>
+      </a>
+
+      <nav class="rail-nav">
+        <a href="index.html" class="rail-link">
+          <span class="rail-icon">01</span>
+          <span>Хаб</span>
+        </a>
+        <a href="flights.html" class="rail-link">
+          <span class="rail-icon">02</span>
+          <span>Табло</span>
+          <span class="rail-badge" data-saved-badge hidden>1</span>
+        </a>
+        <a href="cabin.html" class="rail-link">
+          <span class="rail-icon">03</span>
+          <span>Салон</span>
+        </a>
+        <a href="services.html" class="rail-link is-active">
+          <span class="rail-icon">04</span>
+          <span>Сервисы</span>
+        </a>
+        <a href="profile.html" class="rail-link">
+          <span class="rail-icon">05</span>
+          <span>Кабинет</span>
+        </a>
+      </nav>
+
+      <div class="rail-clock">
+        <span>ВРЕМЯ ХАБА</span>
+        <strong data-hub-clock>12:00</strong>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <div class="metar-bar glass-panel">
+        <span class="metar-live"><span class="pulse-amber"></span> ПАРКИНГ И ПРИВИЛЕГИИ</span>
+        <span>КРЫТЫЙ УРОВЕНЬ П1: СВОБОДНО 42 МЕСТА · ЗАРЯДКА ЭЛЕКТРОКАРОВ</span>
+        <span class="mono-tag">СЕРВИС 24/7</span>
+      </div>
+
+      <main>
+        <div class="section-head">
+          <span class="mono-tag">ИНФРАСТРУКТУРА ХАБА</span>
+          <h2>Паркинг, VIP-трансфер и бизнес-залы</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="range-box glass-panel">
+            <div>
+              <span class="mono-tag">МНОГОУРОВНЕВЫЙ ПАРКИНГ</span>
+              <h3>Расчёт парковки и трансфера</h3>
+            </div>
+
+            <div class="sector-chips" role="group" aria-label="Уровень паркинга">
+              <button type="button" class="sector-chip is-active" data-park-rate="2500" data-park-name="Уровень П1 · VIP у терминала">П1 VIP (2 500 ₽/сут)</button>
+              <button type="button" class="sector-chip" data-park-rate="1400" data-park-name="Уровень П2 · Бизнес">П2 Бизнес (1 400 ₽/сут)</button>
+              <button type="button" class="sector-chip" data-park-rate="800" data-park-name="Сектор П3 · Долгосрочный">П3 (800 ₽/сут)</button>
+            </div>
+
+            <label class="slider-field">
+              <div class="slider-head">
+                <span>Срок стоянки автомобиля</span>
+                <span class="mono-tag" data-park-days-val>5 суток</span>
+              </div>
+              <input type="range" min="1" max="21" step="1" value="5" data-park-days>
+            </label>
+
+            <div class="sector-chips" role="group" aria-label="Опции трансфера">
+              <button type="button" class="sector-chip is-active" data-transfer-opt data-opt-price="4500">Подача Maybach к трапу (+4 500 ₽)</button>
+              <button type="button" class="sector-chip" data-transfer-opt data-opt-price="2000">Встреча с табличкой в зале (+2 000 ₽)</button>
+            </div>
+            <div class="telemetry-metrics">
+              <div>
+                <span>ВЫБРАННЫЙ УРОВЕНЬ</span>
+                <strong data-park-label>Уровень П1 · VIP</strong>
+              </div>
+              <div>
+                <span>ИТОГО К ОПЛАТЕ</span>
+                <strong data-park-total>17 000 ₽</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn-primary btn-full" data-book-parking>
+              Забронировать место и трансфер
+            </button>
+            <p class="mono-tag" data-park-status role="status"></p>
+          </div>
+
+          <div class="range-box glass-panel">
+            <div>
+              <span class="mono-tag">ПАНОРАМНЫЕ БИЗНЕС-ЗАЛЫ</span>
+              <h3>Доступ в лаунжи и меню на борт</h3>
+            </div>
+
+            <div class="floor-zone-box">
+              <strong>Лаунж «Стратосфера» · Сектор А3</strong>
+              <span>Загруженность сейчас: 32% (Свободно 48 мест) · Душевые, спальные капсулы, шведский стол</span>
+              <div style="margin-top: 10px;">
+                <button type="button" class="btn-glass btn-sm" data-book-lounge="Лаунж «Стратосфера»">Оформить проход по QR</button>
+              </div>
+            </div>
+
+            <div class="floor-zone-box">
+              <strong>VIP-гостиная «Первый» · Перрон С</strong>
+              <span>Загруженность сейчас: 18% (Приватные переговорные) · Индивидуальный паспортный контроль</span>
+              <div style="margin-top: 10px;">
+                <button type="button" class="btn-glass btn-sm" data-book-lounge="VIP-гостиная «Первый»">Оформить проход по QR</button>
+              </div>
+            </div>
+
+            <div class="floor-zone-box">
+              <strong>Авторское меню от шефа к вашему креслу</strong>
+              <span>Подача горячего ужина на борту через 30 минут после взлёта (включено для 1-го класса)</span>
+              <div style="margin-top: 10px;">
+                <button type="button" class="btn-glass btn-sm" data-book-lounge="Авторское меню на борт">Добавить в посадочный талон</button>
+              </div>
+            </div>
+
+            <p class="mono-tag" data-lounge-status role="status"></p>
+          </div>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <a href="https://github.io" target="_blank" rel="noopener noreferrer" class="signature-link">
+          <span class="rail-dot"></span>pompeo made it.
+        </a>
+        <span class="mono-tag">АЭРО ХАБ 173 · СЕРВИСЫ И ПАРКИНГ</span>
+      </footer>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
